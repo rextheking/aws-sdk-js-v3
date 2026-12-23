@@ -8295,7 +8295,7 @@ __metadata:
     "@aws-sdk/signature-v4-crt": "workspace:^3.1196.0"
     "@aws-sdk/signature-v4-multi-region": "workspace:^3.996.53"
     "@aws-sdk/types": "workspace:^3.975.2"
-    "@smithy/core": "npm:^3.43.2"
+    "@smithy/core": "npm:^3.43.3"
     "@smithy/fetch-http-handler": "npm:^5.8.1"
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/snapshot-testing": "npm:^2.4.1"
@@ -11319,6 +11319,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@aws-sdk/signature-v4-multi-region@workspace:packages-internal/signature-v4-multi-region"
   dependencies:
+    "@aws-sdk/core": "workspace:^3.982.2"
     "@aws-sdk/types": "workspace:^3.975.2"
     "@smithy/signature-v4": "npm:^5.7.6"
     "@smithy/types": "npm:^4.21.0"
@@ -15239,6 +15240,16 @@ __metadata:
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
   checksum: 10c0/2c4ce40a477b8adfc7cdfe4bac7ef9b7d92258fc1ee196bac51496d45300df5f3aae3fa85b78916f9560149a2255a2f890af13ab55838c2536ce4e1de8b49e74
+  languageName: node
+  linkType: hard
+
+"@smithy/core@npm:^3.43.3":
+  version: 3.43.3
+  resolution: "@smithy/core@npm:3.43.3"
+  dependencies:
+    "@smithy/types": "npm:^4.21.0"
+    tslib: "npm:^2.6.2"
+  checksum: 10c0/5e5613510b54fade75e3987d68a08ac568c08d1669c30a33c2c6cf484210910992ff151555f671cf07590ef38a789344ac6ac980b039174ec51088e1b512b9ce
   languageName: node
   linkType: hard
 

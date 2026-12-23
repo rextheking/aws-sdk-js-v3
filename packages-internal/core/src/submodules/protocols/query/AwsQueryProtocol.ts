@@ -17,7 +17,8 @@ import type {
 } from "@smithy/types";
 
 import { ProtocolLib } from "../ProtocolLib";
-import { XmlShapeDeserializer } from "../xml/XmlShapeDeserializer";
+import type { XmlShapeDeserializer } from "../xml/XmlShapeDeserializer";
+import { XmlShapeDeserializer2 } from "../xml/XmlShapeDeserializer2";
 import { QueryShapeSerializer } from "./QueryShapeSerializer";
 
 /**
@@ -51,7 +52,7 @@ export class AwsQueryProtocol extends RpcProtocol {
       serializeEmptyLists: true,
     };
     this.serializer = new QueryShapeSerializer(settings);
-    this.deserializer = new XmlShapeDeserializer(settings);
+    this.deserializer = new XmlShapeDeserializer2(settings);
   }
 
   public getShapeId(): string {

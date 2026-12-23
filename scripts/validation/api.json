@@ -235,9 +235,12 @@
     "state": "object",
     "validateSigningProperties": "function",
     "XmlCodec": "function",
+    "XmlCodec2": "function",
     "XmlSettings": "type(intersection)",
     "XmlShapeDeserializer": "function",
-    "XmlShapeSerializer": "function"
+    "XmlShapeDeserializer2": "function",
+    "XmlShapeSerializer": "function",
+    "XmlShapeSerializer2": "function"
   },
   "@aws-sdk/core/account-id-endpoint": {
     "ACCOUNT_ID_ENDPOINT_MODE_VALUES": "object",
@@ -399,9 +402,12 @@
     "QuerySerializerSettings": "type(intersection)",
     "QueryShapeSerializer": "function",
     "XmlCodec": "function",
+    "XmlCodec2": "function",
     "XmlSettings": "type(intersection)",
     "XmlShapeDeserializer": "function",
-    "XmlShapeSerializer": "function"
+    "XmlShapeDeserializer2": "function",
+    "XmlShapeSerializer": "function",
+    "XmlShapeSerializer2": "function"
   },
   "@aws-sdk/core/util": {
     "ARN": "type(interface)",
